@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.sentiment-positive {
+  @apply text-green-600 font-semibold;
+}
+
+.sentiment-negative {
+  @apply text-red-600 font-semibold;
+}
+
+.sentiment-neutral {
+  @apply text-gray-600 font-semibold;
+}
+
+.badge-positive {
+  @apply bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs;
+}
+
+.badge-negative {
+  @apply bg-red-100 text-red-800 px-2 py-1 rounded-full text-xs;
+}
+
+.badge-neutral {
+  @apply bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition-shadow;
+}
+
+.card-hover {
+  @apply hover:bg-gray-50 cursor-pointer transition-colors;
+}
+
+.loading {
+  @apply animate-pulse;
+}
+
+.spinner {
+  @apply inline-block animate-spin;
+}

@@ -1,0 +1,87 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables (NEVER commit these!)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+.next/
+out/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.cache/
+.eslintcache
+
+# Local development
+.env.local
+.turbo/
+
+# Production
+.next/
+out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Vercel
+.vercel/
+
+# Render
+.render/
+
+# Node
+.pnpm-store/
+
+# Misc
+.vscode
+.idea
+*.iml
+*.ipr
+*.iws
+*.sublime-workspace
+*.sublime-project
+.classpath
+.c9/
+*.launch
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+
+# dotenv environment variables file
+.env.local
+
+# vercel
+.vercel
